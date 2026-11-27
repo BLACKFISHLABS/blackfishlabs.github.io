@@ -8,7 +8,7 @@
 		content="A blackfish.labs é uma prop trading: desenvolve e opera estratégias algoritmicas com capital próprio e tecnologia para monitorar mercados e automatizar operações.">
 	<meta name="author" content="Jeferson Cruz">
 	<meta name="robots" content="index, follow">
-	<meta name="theme-color" content="#f5f8f8">
+	<meta name="theme-color" content="#f2f2ef">
 	<link rel="canonical" href="https://blackfishlabs.com.br/">
 	<link rel="icon" href="img/blackfish-favicon.png">
 	<link rel="manifest" href="./manifest.json">
@@ -29,7 +29,7 @@
 		// Owns the theme for every surface that reacts to it. Runs before first paint to avoid a flash.
 		var BlackfishTheme = (function () {
 			var KEY = 'theme';
-			var COLORS = { light: '#f5f8f8', dark: '#070c0f' };
+			var COLORS = { light: '#f2f2ef', dark: '#0a0a0a' };
 			var media = window.matchMedia('(prefers-color-scheme: dark)');
 			var themeColor = document.querySelector('meta[name="theme-color"]');
 
@@ -172,14 +172,6 @@
 						Desenvolvemos tecnologia para monitorar mercados, automatizar operações e analisar commodities agrícolas.
 					</p>
 
-					<div class="hero__actions">
-						<a class="btn btn--primary" href="#metodo">
-							Conheça nosso processo
-							<svg class="icon" aria-hidden="true">
-								<use href="#i-arrow" />
-							</svg>
-						</a>
-					</div>
 					<p class="hero__reassure">Não oferecemos gestão nem recomendação de investimentos.</p>
 				</div>
 
@@ -221,7 +213,7 @@
 					</ul>
 				</div>
 
-				<figure class="trend-panel" aria-labelledby="trend-cap">
+				<figure class="trend-panel">
 					<div class="trend-panel__body">
 						<svg class="trend-chart" viewBox="0 0 720 320" aria-hidden="true">
 							<path class="trend-chart__grid"
@@ -304,9 +296,6 @@
 						</svg>
 					</div>
 
-					<figcaption id="trend-cap" class="trend-panel__cap">
-						Representação genérica de dados de mercado. Estratégias, sinais e parâmetros operacionais são confidenciais.
-					</figcaption>
 				</figure>
 			</div>
 		</section>

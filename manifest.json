@@ -4,8 +4,8 @@
 	"description": "Laboratório de tecnologia para trading: monitoramento de mercados, grid trading automatizado e análise de commodities agrícolas.",
 	"start_url": "/",
 	"display": "standalone",
-	"theme_color": "#f5f8f8",
-	"background_color": "#f5f8f8",
+	"theme_color": "#f2f2ef",
+	"background_color": "#f2f2ef",
 	"icons": [
 		{
 			"src": "pwalogo-192.png",
